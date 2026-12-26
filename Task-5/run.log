@@ -1,0 +1,33 @@
+Sandbox Network Error: hit restricted [142.251.37.142:443]
+Sandbox Network Error: hit restricted [142.251.37.142:443]
+Sandbox Network Error: hit restricted [142.251.37.142:443]
+Sandbox Network Error: hit restricted [142.251.37.142:443]
+Sandbox Network Error: hit restricted [142.251.37.142:443]
+[INFO] Loading YOLO model: C:\Users\Admin\HUAWEI_HCCDA_AI\yolov8n.pt
+[INFO] Source: C:\Users\Admin\Downloads\8965526-uhd_2160_3840_25fps.mp4
+[INFO] Resolution: 2160x3840 @ 25.00 fps, frames=315
+[INFO] Processing/output size: 1280x2275
+[INFO] Writing output to: C:\Users\Admin\HUAWEI_HCCDA_AI\projects\p11\Task-5\output\output_8965526-uhd_2160_3840_25fps.mp4
+[FRAME 15/315] workers=2 safe=2 unsafe=0 fps=1.9
+[FRAME 30/315] workers=2 safe=2 unsafe=0 fps=2.4
+[FRAME 45/315] workers=2 safe=2 unsafe=0 fps=2.5
+[FRAME 60/315] workers=2 safe=2 unsafe=0 fps=2.5
+[FRAME 75/315] workers=2 safe=2 unsafe=0 fps=2.6
+[FRAME 90/315] workers=2 safe=2 unsafe=0 fps=2.5
+[FRAME 105/315] workers=2 safe=2 unsafe=0 fps=2.6
+[FRAME 120/315] workers=2 safe=2 unsafe=0 fps=2.6
+[FRAME 135/315] workers=3 safe=2 unsafe=1 fps=2.6
+[FRAME 150/315] workers=3 safe=2 unsafe=1 fps=2.6
+[FRAME 165/315] workers=2 safe=2 unsafe=0 fps=2.4
+[FRAME 180/315] workers=2 safe=2 unsafe=0 fps=2.6
+[FRAME 195/315] workers=2 safe=2 unsafe=0 fps=2.6
+[FRAME 210/315] workers=3 safe=2 unsafe=1 fps=2.6
+[FRAME 225/315] workers=2 safe=2 unsafe=0 fps=2.6
+[FRAME 240/315] workers=2 safe=2 unsafe=0 fps=2.6
+[FRAME 255/315] workers=4 safe=2 unsafe=2 fps=2.5
+[FRAME 270/315] workers=2 safe=2 unsafe=0 fps=2.5
+[FRAME 285/315] workers=2 safe=2 unsafe=0 fps=2.5
+[FRAME 300/315] workers=2 safe=2 unsafe=0 fps=2.5
+[FRAME 315/315] workers=2 safe=2 unsafe=0 fps=2.5
+[DONE] Processed 315 frames.
+[DONE] Output saved to: C:\Users\Admin\HUAWEI_HCCDA_AI\projects\p11\Task-5\output\output_8965526-uhd_2160_3840_25fps.mp4
